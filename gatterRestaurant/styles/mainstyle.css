@@ -1,0 +1,12 @@
+/* Adam's Resturant*/
+body {
+    background-color:#663399;
+    margin: 0px;
+    padding: 0px;
+}
+
+img {
+  max-width: 100%; /* Ensures it fits its container */
+  width: 25%;    /* Sets a specific width */
+  height: auto;    /* Preserves original proportions */
+}
